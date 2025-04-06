@@ -1,0 +1,1 @@
+Will have the navigation for the mentor connect, athlete profile and sign up for basic structure. home page will also have the problems faced and solution given by our project
